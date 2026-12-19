@@ -18,3 +18,41 @@ The workflow at `.github/workflows/pages.yml` deploys `dist/` when the repositor
 ## Privacy and limitations
 
 Files never leave the browser. The tool uses deterministic heuristics, not a trained model, and a warning is not proof of an error or of personal data. Review results in their business context before changing a dataset.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Data-lens-AI-"]
+    root --> n0[".github/ (1 files): GitHub Actions workflows"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Data-lens-AI-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 4 |
+| **Primary Languages** | Documentation / Assets |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Clone repository** | `git clone https://github.com/tabishsyed777/Data-lens-AI-.git` |
